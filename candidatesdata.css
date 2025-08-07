@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    font-family:'Times New Roman', Times, serif;
+
+}
+#navbar{
+        display: flex;
+        flex-wrap: wrap;
+        
+}
+#header {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+    background-color: rgb(25, 46, 141);
+    color: white;
+}
+
+#liked {
+    background-color: green;
+    color: white;
+    border: 1px solid white;
+    border-radius: 10px;
+    height: 35px;
+    font-size: 16px;
+}
+#liked:hover{
+    background-color: rgb(1, 100, 1);
+    cursor: pointer;
+    text-shadow: 1px 1px 2px black;;
+}
+#rejected {
+    background-color: red;
+    color: white;
+    border: 1px solid white;
+    border-radius: 10px;
+    height: 35px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    padding: 10rem;
+    background-color: rgb(91, 105, 165);
+}
+
+fieldset {
+    display: flex;
+    flex-direction: column;
+    padding: 60px;
+    color: white;
+    background-color: rgb(25, 46, 141);
+    flex-wrap: wrap;
+    border: 1px solid black;
+}
+
+#collectingData {
+    display: flex;
+    flex-direction: column;
+}
+h2{
+    margin-bottom: 2rem ;
+}
+#submit-btn{
+
+    background-color: #f7f7f7;
+    border: 1px solid #ffffff;
+    color: rgb(22, 0, 150);
+    height: 30px;
+    width: 60px;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+#submit-btn{
+
+    background-color: #101038;
+    border: 1px solid #fdfdfd;
+    color: white;
+    height: 30px;
+    width: 60px;
+    font-family:'Times New Roman', Times, serif;
+}

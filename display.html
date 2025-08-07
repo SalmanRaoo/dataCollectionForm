@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Display Data</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header id="header">
+    <span id="center">
+      <strong>Displaying Niazi Ki Dulhan Data</strong>
+    </span>
+   <span id="left">
+      <button id="liked" onclick="likedCount()">Liked (<span id="liked-display">0</span>)</button>
+      <button id="rejected" onclick="rejectedCount()">Rejected (<span id="rejected-display">0</span>)</button>
+    </span>
+  </header>
+
+  <main>
+    <fieldset>
+      <h2>Niazi Ki Dulhan Ka Data</h2>
+
+      <p><strong>First Name:</strong> <span id="first-name-display"></span></p><br>
+      <p><strong>Last Name:</strong> <span id="last-name-display"></span></p><br>
+      <p><strong>Contact:</strong> <span id="contact-display"></span></p><br>
+      <p><strong>Nationality:</strong> <span id="nationality-display"></span></p><br>
+      <p><strong>Gender:</strong> <span id="gender-display"></span></p><br>
+      <p><strong>Education:</strong> <span id="education-display"></span></p><br>
+
+    </fieldset>
+  </main>
+
+  <script src="display.js"></script>
+</body>
+
+</html>

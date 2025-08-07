@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collecting User Data</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header id="header">
+    <span id="center">
+      <strong>Collecting Data For Niazi Ki Dulhan</strong>
+    </span>
+    <span id="left">
+      <button id="liked" onclick="likedCount()">Liked (<span id="liked-display">0</span>)</button>
+      <button id="rejected" onclick="rejectedCount()">Rejected (<span id="rejected-display">0</span>)</button>
+    </span>
+  </header>
+
+  <main>
+    <fieldset>
+      <h2>Niazi Ki Dulhan Ka Data</h2>
+      <form id="collectingData" action="display.html" method="GET">
+        <label for="first-name">First Name:</label>
+        <input type="text" id="first-name" name="first-name" required /><br />
+
+        <label for="last-name">Last Name:</label>
+        <input type="text" id="last-name" name="last-name" required /><br />
+
+        <label for="contact">Contact:</label>
+        <input type="text" id="contact" name="contact" required /><br />
+
+        <label for="nationality">Nationality:</label>
+        <select id="nationality" name="nationality" required>
+          <option value="Pakistan">Pakistan</option>
+          <option value="Indian">Indian</option>
+          <option value="French">French</option>
+          <option value="American">American</option>
+          <option value="Arabian">Arabian</option>
+          <option value="Africa">Africa</option>
+          <option value="Nahi Bata Rahi">Nahi Bata Rahi</option>
+        </select><br />
+
+        <label>Gender:</label>
+        <label><input type="radio" name="gender" value="Male" /> Male</label>
+        <label><input type="radio" name="gender" value="Female" /> Female</label><br />
+
+        <label for="education">Education (recent):</label>
+        <input type="text" id="education" value="" name="education" required /><br />
+
+        <button id="submit-btn" type="submit">Submit</button>
+      </form>
+    </fieldset>
+  </main>
+
+  <script src="form.js"></script>
+</body>
+
+</html>
